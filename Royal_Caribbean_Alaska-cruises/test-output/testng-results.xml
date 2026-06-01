@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-25T09:22:16 IST" name="Suite" finished-at="2026-05-25T09:23:23 IST" duration-ms="67142">
+    <groups>
+    </groups>
+    <test started-at="2026-05-25T09:22:16 IST" name="Test" finished-at="2026-05-25T09:23:23 IST" duration-ms="67142">
+      <class name="com.miniProject.RoyalCaribbeanTestNG">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.miniProject.RoyalCaribbeanTestNG@33d512c1]" started-at="2026-05-25T09:22:16 IST" name="setup" finished-at="2026-05-25T09:22:21 IST" duration-ms="4629" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="launchAndSearch()[pri:1, instance:com.miniProject.RoyalCaribbeanTestNG@33d512c1]" started-at="2026-05-25T09:22:21 IST" name="launchAndSearch" finished-at="2026-05-25T09:22:50 IST" duration-ms="28844" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchAndSearch -->
+        <test-method signature="navigateToBooking()[pri:2, instance:com.miniProject.RoyalCaribbeanTestNG@33d512c1]" started-at="2026-05-25T09:22:50 IST" name="navigateToBooking" finished-at="2026-05-25T09:22:59 IST" duration-ms="9252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigateToBooking -->
+        <test-method signature="filterAndSort()[pri:3, instance:com.miniProject.RoyalCaribbeanTestNG@33d512c1]" started-at="2026-05-25T09:22:59 IST" name="filterAndSort" finished-at="2026-05-25T09:23:10 IST" duration-ms="10536" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- filterAndSort -->
+        <test-method signature="printResults()[pri:4, instance:com.miniProject.RoyalCaribbeanTestNG@33d512c1]" started-at="2026-05-25T09:23:10 IST" name="printResults" finished-at="2026-05-25T09:23:11 IST" duration-ms="904" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- printResults -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.miniProject.RoyalCaribbeanTestNG@33d512c1]" started-at="2026-05-25T09:23:11 IST" name="tearDown" finished-at="2026-05-25T09:23:23 IST" duration-ms="12905" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.miniProject.RoyalCaribbeanTestNG -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
